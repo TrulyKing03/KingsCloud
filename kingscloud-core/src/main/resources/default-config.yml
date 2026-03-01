@@ -1,0 +1,36 @@
+nodeId: manager-1
+defaultLocale: en_US
+
+directories:
+  modules: modules
+  templates: templates
+  languages: languages
+
+roots:
+  - id: root-1
+    host: 127.0.0.1
+    managerPort: 19132
+    wrapperPort: 19133
+    weight: 100
+    active: true
+
+routing:
+  strategy: HYBRID
+
+autoscaling:
+  enabled: true
+  group: proxy
+  minInstances: 1
+  maxInstances: 8
+  scaleUpThreshold: 0.82
+  scaleDownThreshold: 0.25
+  evaluationSeconds: 10
+
+storage:
+  type: SQLITE
+  jdbcUrl: jdbc:sqlite:kingscloud.db
+  username: ""
+  password: ""
+  mongoUri: mongodb://localhost:27017
+  mongoDatabase: kingscloud
+

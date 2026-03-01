@@ -1,0 +1,16 @@
+name: KingsCloud
+main: dev.trulyking.kingscloud.platform.spigot.KingsCloudSpigotPlugin
+version: ${version}
+api-version: "1.20"
+authors: [TrulyKing03]
+commands:
+  kingscloud:
+    description: KingsCloud management command
+    usage: /kingscloud <status|roots|proxies|modules|reload>
+    aliases: [kcloud]
+    permission: kingscloud.admin
+permissions:
+  kingscloud.admin:
+    description: Access to all KingsCloud commands
+    default: op
+

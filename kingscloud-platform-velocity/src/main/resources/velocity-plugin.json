@@ -1,0 +1,11 @@
+{
+  "id": "kingscloud",
+  "name": "KingsCloud",
+  "version": "${version}",
+  "description": "KingsCloud platform adapter for Velocity",
+  "authors": [
+    "TrulyKing03"
+  ],
+  "main": "dev.trulyking.kingscloud.platform.velocity.KingsCloudVelocityPlugin"
+}
+

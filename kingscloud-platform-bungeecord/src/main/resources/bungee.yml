@@ -1,0 +1,6 @@
+name: KingsCloud
+main: dev.trulyking.kingscloud.platform.bungeecord.KingsCloudBungeePlugin
+version: ${version}
+author: TrulyKing03
+description: KingsCloud platform adapter for BungeeCord
+

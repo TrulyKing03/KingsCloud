@@ -1,0 +1,5 @@
+messages:
+  startup: "KingsCloud is online"
+  reload: "KingsCloud reloaded"
+  error: "An internal error occurred"
+
